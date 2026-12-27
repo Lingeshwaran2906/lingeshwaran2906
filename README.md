@@ -133,13 +133,15 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Lingeshwaran2906&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117" alt="GitHub contribution streak" />
+<img src="https://raw.githubusercontent.com/Lingeshwaran2906/lingeshwaran2906/output/contribution-summary.svg" width="100%" alt="GitHub all-time and yearly contribution totals, generated from the GitHub contribution calendar" />
 
 <br/><br/>
 
 <img src="https://raw.githubusercontent.com/Lingeshwaran2906/lingeshwaran2906/output/github-contribution-grid-snake.gif" width="100%" alt="Animated GitHub contribution graph" />
 
 </div>
+
+<sub>The summary is calculated from GitHub's contribution calendar: the all-time figure is the sum of yearly totals, and the year columns are separate calendar-year counts. It is refreshed automatically by GitHub Actions.</sub>
 
 ---
 
