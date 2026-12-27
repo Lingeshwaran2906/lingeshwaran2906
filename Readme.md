@@ -82,7 +82,7 @@ Building practical software across **web, desktop, browser extensions, automatio
 |---|---|---|
 | **Sonara Desktop Enhancements** · [Upstream project](https://github.com/Inventor365/Sonara) | Kotlin · Compose Multiplatform · FFmpeg · Skia | Desktop music-client customizations, audio profiles, spatial DSP, media preloading, and synchronized video playback. |
 | **LocalMate — Private Autofill Vault** | Chrome MV3 · JavaScript · Web Crypto API | Local-first multi-profile form autofill and encrypted password vault using PBKDF2-SHA-256 and AES-GCM-256. |
-| **AeroMind AI** · [Project repository](https://github.com/lingeshwaran2906/testdummy) | TypeScript · React · Vite · Python · ML | Experimental AI dashboard with opt-in browser context, screenshot OCR import, cryptographic verification utilities, and walk-forward model evaluation. |
+| **AeroMind AI** *(project source not published)* | TypeScript · React · Vite · Python · ML | Experimental AI dashboard with opt-in browser context, screenshot OCR import, cryptographic verification utilities, and walk-forward model evaluation. |
 | **WhatsApp Web AI & Automation Mod** | Chrome MV3 · JavaScript · Gemini API · SheetJS | Experimental enhancements for voice-note transcription, bilingual translation, text-to-speech, and spreadsheet chat export. |
 
 ### 📊 Machine Learning & Data Projects
