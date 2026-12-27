@@ -137,7 +137,7 @@
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/Lingeshwaran2906/lingeshwaran2906/output/streak-summary.svg" width="100%" alt="Current GitHub contribution streak and the date it started" />
+<img src="https://raw.githubusercontent.com/Lingeshwaran2906/lingeshwaran2906/output/streak-summary.svg?v=20261227-20250929" width="100%" alt="Current GitHub contribution streak and the date it started" />
 
 <br/><br/>
 
