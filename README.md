@@ -10,8 +10,8 @@
 </p>
 
 <p>
-  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=lingu2906%40gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-Contact%20me-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Contact me by Gmail" />
+  <a href="mailto:lingu2906@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-Contact%20me-2563EB?style=for-the-badge" alt="Email Lingeshwaran" />
   </a>
   <a href="https://www.linkedin.com/in/lingeshwaran-e/">
     <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn" />
@@ -22,8 +22,6 @@
 </p>
 
 <p>
-  <a href="mailto:lingu2906@gmail.com">Use another email app</a>
-  &nbsp;·&nbsp;
   <a href="https://github.com/Lingeshwaran2906?tab=repositories">Browse repositories</a>
 </p>
 
@@ -149,16 +147,10 @@
 
 ### Let's build something meaningful.
 
-<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=lingu2906%40gmail.com">
-  <img src="https://img.shields.io/badge/GET%20IN%20TOUCH-Open%20Gmail-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Open Gmail compose" />
-</a>
-
 <p>
   <a href="https://www.linkedin.com/in/lingeshwaran-e/">LinkedIn</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/Lingeshwaran2906">GitHub</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:lingu2906@gmail.com">Email</a>
 </p>
 
 <sub><i>Build with curiosity. Improve with every iteration.</i></sub>
