@@ -24,6 +24,9 @@ jobs:
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
             dist/github-contribution-grid-snake.gif
 
+      - name: Make generated assets writable
+        run: sudo chmod -R a+rwX dist
+
       - name: Build verified yearly and all-time contribution summary
         uses: actions/github-script@v7
         with:
