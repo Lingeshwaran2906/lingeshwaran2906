@@ -154,18 +154,18 @@ jobs:
               cursor = dateKey(previous);
             }
 
-            const sinceLabel = streakSince
-              ? new Date(`${streakSince}T00:00:00Z`).toLocaleDateString("en-IN", {
-                  day: "2-digit",
-                  month: "short",
-                  year: "numeric",
-                  timeZone: "UTC"
-                })
-              : "No active streak";
+            // "Since" means the date this GitHub account was created,
+            // not the start date of the current contribution streak.
+            const sinceLabel = new Date(profile.user.createdAt).toLocaleDateString("en-IN", {
+              day: "2-digit",
+              month: "short",
+              year: "numeric",
+              timeZone: "UTC"
+            });
 
             const streakSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-labelledby="title desc">
-              <title id="title">Current GitHub contribution streak</title>
-              <desc id="desc">Current streak: ${currentStreak} days. Since: ${sinceLabel}.</desc>
+              <title id="title">Current streak and GitHub membership date</title>
+              <desc id="desc">Current contribution streak: ${currentStreak} days. GitHub member since: ${sinceLabel}.</desc>
               <defs>
                 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
                   <stop offset="0%" stop-color="#101827"/>
@@ -183,7 +183,7 @@ jobs:
               <text x="52" y="112" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="48" font-weight="700">${currentStreak}</text>
               <text x="170" y="107" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="19">CURRENT STREAK</text>
               <text x="170" y="132" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="13">consecutive days</text>
-              <text x="552" y="91" fill="#a5b4fc" font-family="Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="3">SINCE</text>
+              <text x="552" y="91" fill="#a5b4fc" font-family="Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="2">GITHUB MEMBER SINCE</text>
               <text x="552" y="128" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="600">${sinceLabel}</text>
               <rect x="48" y="158" width="904" height="3" rx="1.5" fill="url(#accent)" opacity=".8">
                 <animate attributeName="opacity" values=".45;1;.45" dur="4s" repeatCount="indefinite"/>
