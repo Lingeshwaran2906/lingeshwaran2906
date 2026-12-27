@@ -35,8 +35,8 @@ Building practical software across **web, desktop, browser extensions, automatio
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Lingeshwaran2906/jurix-sih-2026">JURIX — Legal & Investigation DMS</a></h3>
-      <p><sub>TypeScript · React 19 · Express · Tailwind CSS · Gemini AI</sub></p>
+      <h3>JURIX — Legal & Investigation DMS</h3>
+      <p><sub>Private SIH prototype · TypeScript · React 19 · Express · Tailwind CSS · Gemini AI</sub></p>
       <p>A Smart India Hackathon 2026 prototype for digital case management, evidence tracking, and investigative workflows.</p>
       <ul>
         <li>Case dossiers and SHA-256 chain-of-custody tracking.</li>
@@ -44,7 +44,7 @@ Building practical software across **web, desktop, browser extensions, automatio
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/quantyx-tech/qtyx">QUANTYX Technology Platform</a></h3>
+      <h3><a href="https://github.com/Lingeshwaran2906/quantyx">QUANTYX Technology Platform</a></h3>
       <p><sub>TypeScript · React 19 · Express · Hono · Cloudflare Workers · D1 · SQLite</sub></p>
       <p>A full-stack institute website and course-enquiry management platform.</p>
       <ul>
