@@ -62,7 +62,7 @@
       <p><strong>Institute Website &amp; Management Platform</strong></p>
       <p>A full-stack website with a course catalogue, application flow, and administration portal.</p>
       <p>
-        <a href="https://thequantyx.xyz"><img src="https://img.shields.io/badge/VISIT-LIVE%20WEBSITE-16A34A?style=flat-square" alt="Visit QUANTYX website" /></a>
+        <a href="https://quantix.xyz"><img src="https://img.shields.io/badge/VISIT-LIVE%20WEBSITE-16A34A?style=flat-square" alt="Visit QUANTYX website" /></a>
         <a href="https://github.com/Lingeshwaran2906/quantyx"><img src="https://img.shields.io/badge/SOURCE-GITHUB-181717?style=flat-square&amp;logo=github" alt="QUANTYX source code" /></a>
       </p>
       <sub>React · TypeScript · Express · Cloudflare Workers · D1 · SQLite</sub>
