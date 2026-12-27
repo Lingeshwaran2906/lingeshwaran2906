@@ -27,14 +27,13 @@ jobs:
       - name: Make generated assets writable
         run: sudo chmod -R a+rwX dist
 
-      - name: Build verified yearly and all-time contribution summary
+      - name: Calculate all-time GitHub contributions
         uses: actions/github-script@v7
         with:
           script: |
             const login = context.repo.owner;
             const now = new Date();
             const currentYear = now.getUTCFullYear();
-            const previousYear = currentYear - 1;
 
             const profile = await github.graphql(
               `query($login: String!) {
@@ -44,8 +43,6 @@ jobs:
             );
 
             const createdYear = new Date(profile.user.createdAt).getUTCFullYear();
-            const yearly = {};
-
             const query = `query($login: String!, $from: DateTime!, $to: DateTime!) {
               user(login: $login) {
                 contributionsCollection(from: $from, to: $to) {
@@ -54,6 +51,8 @@ jobs:
               }
             }`;
 
+            let allTime = 0;
+
             for (let year = createdYear; year <= currentYear; year++) {
               const from = new Date(Date.UTC(year, 0, 1)).toISOString();
               const to = year === currentYear
@@ -61,52 +60,41 @@ jobs:
                 : new Date(Date.UTC(year + 1, 0, 1)).toISOString();
 
               const result = await github.graphql(query, { login, from, to });
-              yearly[year] = result.user.contributionsCollection.contributionCalendar.totalContributions;
+              allTime += result.user.contributionsCollection.contributionCalendar.totalContributions;
             }
 
-            const allTime = Object.values(yearly).reduce((sum, value) => sum + value, 0);
-            const previous = yearly[previousYear] ?? 0;
-            const current = yearly[currentYear] ?? 0;
-
-            const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-labelledby="title desc">
-              <title id="title">GitHub contribution summary for ${login}</title>
-              <desc id="desc">All-time contributions: ${allTime}. ${previousYear}: ${previous}. ${currentYear}: ${current}.</desc>
+            const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-labelledby="title desc">
+              <title id="title">All-time GitHub contributions for ${login}</title>
+              <desc id="desc">GitHub contribution calendar total: ${allTime} contributions.</desc>
               <defs>
                 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0%" stop-color="#0b1220"/>
+                  <stop offset="0%" stop-color="#080f1e"/>
                   <stop offset="100%" stop-color="#172554"/>
                 </linearGradient>
                 <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
                   <stop offset="0%" stop-color="#38bdf8"/>
-                  <stop offset="100%" stop-color="#818cf8"/>
+                  <stop offset="55%" stop-color="#6366f1"/>
+                  <stop offset="100%" stop-color="#a78bfa"/>
                 </linearGradient>
               </defs>
-              <rect width="1000" height="270" rx="22" fill="url(#bg)"/>
-              <rect x="1" y="1" width="998" height="268" rx="21" fill="none" stroke="#60a5fa" stroke-opacity=".28"/>
-              <text x="42" y="54" fill="#a5b4fc" font-family="Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="3">GITHUB CONTRIBUTIONS</text>
-              <text x="42" y="145" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="76" font-weight="700">${allTime.toLocaleString("en-US")}</text>
-              <text x="45" y="181" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="16">ALL-TIME CONTRIBUTIONS</text>
-              <rect x="45" y="207" width="125" height="4" rx="2" fill="url(#accent)">
-                <animate attributeName="width" values="80;125;80" dur="5s" repeatCount="indefinite"/>
+              <rect width="1000" height="190" rx="22" fill="url(#bg)"/>
+              <rect x="1" y="1" width="998" height="188" rx="21" fill="none" stroke="#60a5fa" stroke-opacity=".3"/>
+              <text x="48" y="58" fill="#a5b4fc" font-family="Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="3">GITHUB ACTIVITY</text>
+              <text x="48" y="133" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="66" font-weight="700">${allTime.toLocaleString("en-US")}</text>
+              <text x="265" y="128" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="20">ALL-TIME CONTRIBUTIONS</text>
+              <rect x="48" y="157" width="904" height="3" rx="1.5" fill="#1e3a8a" opacity=".8"/>
+              <rect x="48" y="157" width="904" height="3" rx="1.5" fill="url(#accent)">
+                <animate attributeName="opacity" values=".55;1;.55" dur="4s" repeatCount="indefinite"/>
               </rect>
-              <line x1="555" y1="48" x2="555" y2="222" stroke="#94a3b8" stroke-opacity=".25"/>
-              <text x="610" y="83" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="2">${previousYear}</text>
-              <text x="610" y="132" fill="#e2e8f0" font-family="Segoe UI,Arial,sans-serif" font-size="39" font-weight="700">${previous.toLocaleString("en-US")}</text>
-              <text x="805" y="83" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="2">${currentYear}</text>
-              <text x="805" y="132" fill="#e2e8f0" font-family="Segoe UI,Arial,sans-serif" font-size="39" font-weight="700">${current.toLocaleString("en-US")}</text>
-              <text x="610" y="177" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="13">YEARLY TOTAL</text>
-              <text x="805" y="177" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="13">YEARLY TOTAL</text>
-              <text x="610" y="222" fill="#64748b" font-family="Segoe UI,Arial,sans-serif" font-size="11">Updated automatically from GitHub</text>
-              <circle cx="965" cy="32" r="5" fill="#38bdf8">
-                <animate attributeName="opacity" values=".35;1;.35" dur="2.4s" repeatCount="indefinite"/>
+              <circle cx="952" cy="38" r="5" fill="#38bdf8">
+                <animate attributeName="opacity" values=".3;1;.3" dur="2.4s" repeatCount="indefinite"/>
               </circle>
+              <text x="952" y="178" text-anchor="end" fill="#64748b" font-family="Segoe UI,Arial,sans-serif" font-size="10">Updated automatically from GitHub</text>
             </svg>`;
 
             const fs = require("fs");
-            fs.mkdirSync("dist", { recursive: true });
             fs.writeFileSync("dist/contribution-summary.svg", svg, "utf8");
-
-            core.notice(`Contribution summary updated: all-time ${allTime}; ${previousYear} ${previous}; ${currentYear} ${current}.`);
+            core.notice(`All-time GitHub contribution calendar total: ${allTime}.`);
 
       - name: Publish contribution visuals
         uses: crazy-max/ghaction-github-pages@v4
