@@ -137,7 +137,7 @@
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=Lingeshwaran2906&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;hide_total_contributions=true" width="100%" alt="GitHub current and longest contribution streak" />
+<img src="https://raw.githubusercontent.com/Lingeshwaran2906/lingeshwaran2906/output/streak-summary.svg" width="100%" alt="Current GitHub contribution streak and the date it started" />
 
 <br/><br/>
 
