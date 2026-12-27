@@ -17,7 +17,7 @@
     <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn" />
   </a>
   <a href="https://github.com/Lingeshwaran2906">
-    <img src="https://img.shields.io/badge/GITHUB-Explore%20my%20work-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore GitHub" />
+    <img src="https://img.shields.io/badge/GITHUB-Follow%20me-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore GitHub" />
   </a>
 </p>
 
@@ -133,15 +133,17 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Lingeshwaran2906/lingeshwaran2906/output/contribution-summary.svg" width="100%" alt="GitHub all-time and yearly contribution totals, generated from the GitHub contribution calendar" />
+<img src="https://raw.githubusercontent.com/Lingeshwaran2906/lingeshwaran2906/output/contribution-summary.svg" width="100%" alt="All-time GitHub contribution total" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=Lingeshwaran2906&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;hide_total_contributions=true" width="100%" alt="GitHub current and longest contribution streak" />
 
 <br/><br/>
 
 <img src="https://raw.githubusercontent.com/Lingeshwaran2906/lingeshwaran2906/output/github-contribution-grid-snake.gif" width="100%" alt="Animated GitHub contribution graph" />
 
 </div>
-
-<sub>The summary is calculated from GitHub's contribution calendar: the all-time figure is the sum of yearly totals, and the year columns are separate calendar-year counts. It is refreshed automatically by GitHub Actions.</sub>
 
 ---
 
@@ -150,9 +152,15 @@
 ### Let's build something meaningful.
 
 <p>
-  <a href="https://www.linkedin.com/in/lingeshwaran-e/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Lingeshwaran2906">GitHub</a>
+  <a href="mailto:lingu2906@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-Send%20an%20email-2563EB?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Lingeshwaran" />
+  </a>
+  <a href="https://www.linkedin.com/in/lingeshwaran-e/">
+    <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn" />
+  </a>
+  <a href="https://github.com/Lingeshwaran2906">
+    <img src="https://img.shields.io/badge/GITHUB-Follow%20me-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Follow on GitHub" />
+  </a>
 </p>
 
 <sub><i>Build with curiosity. Improve with every iteration.</i></sub>
