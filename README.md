@@ -10,15 +10,17 @@
 </p>
 
 <p>
-  <a href="mailto:lingu2906@gmail.com">
+  <a href="mailto:lingu2906@gmail.com?subject=Hello%20Lingeshwaran">
     <img src="https://img.shields.io/badge/EMAIL-Contact%20me-2563EB?style=for-the-badge" alt="Email Lingeshwaran" />
   </a>
   <a href="https://www.linkedin.com/in/lingeshwaran-e/">
     <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn" />
   </a>
   <a href="https://github.com/Lingeshwaran2906">
-    <img src="https://img.shields.io/badge/GITHUB-Follow%20me-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore GitHub" />
+    <img src="https://img.shields.io/badge/GITHUB-Open%20profile%20to%20follow-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Open GitHub profile to follow" />
   </a>
+  <br/>
+  <sub>GitHub opens your profile; use the Follow button on the profile page to follow.</sub>
 </p>
 
 <p>
@@ -152,14 +154,14 @@
 ### Let's build something meaningful.
 
 <p>
-  <a href="mailto:lingu2906@gmail.com">
+  <a href="mailto:lingu2906@gmail.com?subject=Hello%20Lingeshwaran">
     <img src="https://img.shields.io/badge/EMAIL-Send%20an%20email-2563EB?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Lingeshwaran" />
   </a>
   <a href="https://www.linkedin.com/in/lingeshwaran-e/">
     <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn" />
   </a>
   <a href="https://github.com/Lingeshwaran2906">
-    <img src="https://img.shields.io/badge/GITHUB-Follow%20me-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Follow on GitHub" />
+    <img src="https://img.shields.io/badge/GITHUB-Open%20profile%20to%20follow-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Open GitHub profile to follow" />
   </a>
 </p>
 
