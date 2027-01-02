@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-labelledby="title desc">
+  <title id="title">All-time GitHub contributions for Lingeshwaran2906</title>
+  <desc id="desc">GitHub contribution calendar total: 148 contributions.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080f1e"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="190" rx="22" fill="url(#bg)"/>
+  <rect x="1" y="1" width="998" height="188" rx="21" fill="none" stroke="#60a5fa" stroke-opacity=".3"/>
+  <text x="48" y="58" fill="#a5b4fc" font-family="Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="3">GITHUB ACTIVITY</text>
+  <text x="48" y="133" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="66" font-weight="700">148</text>
+  <text x="265" y="128" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="20">ALL-TIME CONTRIBUTIONS</text>
+  <rect x="48" y="157" width="904" height="3" rx="1.5" fill="#1e3a8a" opacity=".8"/>
+  <rect x="48" y="157" width="904" height="3" rx="1.5" fill="url(#accent)">
+    <animate attributeName="opacity" values=".55;1;.55" dur="4s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="952" cy="38" r="5" fill="#38bdf8">
+    <animate attributeName="opacity" values=".3;1;.3" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="952" y="178" text-anchor="end" fill="#64748b" font-family="Segoe UI,Arial,sans-serif" font-size="10">Updated automatically from GitHub</text>
+</svg>
